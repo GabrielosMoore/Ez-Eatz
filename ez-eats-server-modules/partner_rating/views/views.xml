@@ -1,0 +1,51 @@
+<odoo>
+  <data>
+    <record id="view_partners_form_rating" model="ir.ui.view">
+      <field name="name">view.res.partner.form.rating.inherited</field>
+      <field name="model">res.partner</field>
+      <field name="inherit_id" ref="base.view_partner_form"/>
+      <field eval="1" name="priority"/>
+      <field name="arch" type="xml">
+        <xpath expr="//field[@name='category_id']" position="after">
+          <field name="rating" widget="progressbar"/>
+        </xpath>
+      </field>
+    </record>
+    
+    <record id="sale_order_form_rating" model="ir.ui.view">
+      <field name="name">view.sale.order.form.rating.inherited</field>
+      <field name="model">sale.order</field>
+      <field name="inherit_id" ref="sale.view_order_form"/>
+      <field name="arch" type="xml">
+          <xpath expr="//page[last()]" position="after">
+            <page string="Rating">
+                
+                <separator string="Restaurant Ratings" colspan="4" />
+                    
+                
+                <field name="restaurant_rating_ids" context="{'default_sale_order_id': active_id, }">
+                    <tree string="Restaurant Ratings">
+                        <field name="sale_order_id" invisible="1"/>
+                        <field name="is_driver" invisible="1"/>
+                        <field name="partner_id"/>
+                        <field name="rating" widget="progressbar"/>
+                        <field name="state" />
+                    </tree>
+                </field>
+                <separator string="Driver Ratings" colspan="4" />
+                <field name="driver_rating_ids"  context="{'default_sale_order_id': active_id, }">
+                    <tree string="Driver Ratings">
+                        <field name="sale_order_id" invisible="1"/>
+                        <field name="is_driver" invisible="1"/>
+                        <field name="partner_id"/>
+                        <field name="rating" widget="progressbar"/>
+                        <field name="state" />
+                    </tree>
+                </field>
+            </page>
+          </xpath>
+      </field>
+    </record>
+    
+  </data>
+</odoo>

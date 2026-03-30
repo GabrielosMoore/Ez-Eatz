@@ -1,0 +1,60 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+    <!--
+    <record model="ir.ui.view" id="push-notifications.list">
+      <field name="name">push-notifications list</field>
+      <field name="model">push-notifications.push-notifications</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="value"/>
+          <field name="value2"/>
+        </tree>
+      </field>
+    </record>
+    -->
+
+    <!-- actions opening views on models -->
+    <!--
+    <record model="ir.actions.act_window" id="push-notifications.action_window">
+      <field name="name">push-notifications window</field>
+      <field name="res_model">push-notifications.push-notifications</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+    -->
+
+    <!-- server action to the one above -->
+    <!--
+    <record model="ir.actions.server" id="push-notifications.action_server">
+      <field name="name">push-notifications server</field>
+      <field name="model_id" ref="model_push-notifications_push-notifications"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "tree,form",
+          "res_model": self._name,
+        }
+      </field>
+    </record>
+    -->
+
+    <!-- Top menu item -->
+    <!--
+    <menuitem name="push-notifications" id="push-notifications.menu_root"/>
+    -->
+    <!-- menu categories -->
+    <!--
+    <menuitem name="Menu 1" id="push-notifications.menu_1" parent="push-notifications.menu_root"/>
+    <menuitem name="Menu 2" id="push-notifications.menu_2" parent="push-notifications.menu_root"/>
+    -->
+    <!-- actions -->
+    <!--
+    <menuitem name="List" id="push-notifications.menu_1_list" parent="push-notifications.menu_1"
+              action="push-notifications.action_window"/>
+    <menuitem name="Server to list" id="push-notifications" parent="push-notifications.menu_2"
+              action="push-notifications.action_server"/>
+    -->
+  </data>
+</odoo>

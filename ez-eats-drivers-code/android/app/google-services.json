@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "887002611932",
+    "firebase_url": "https://ez-eats-81feb.firebaseio.com",
+    "project_id": "ez-eats-81feb",
+    "storage_bucket": "ez-eats-81feb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887002611932:android:a1d6cea6b1c98601",
+        "android_client_info": {
+          "package_name": "com.ezeatstt.ezeats"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "887002611932-2ksfrg4qe29fdre2r6kh9aj4o9k0ihrg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA08z8FuKHFoNg_jKnwPDPZ0HCk_sm7xS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "887002611932-2ksfrg4qe29fdre2r6kh9aj4o9k0ihrg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "887002611932-ovuvu2mh3jnmtt5rf5me98fc6vunegid.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ezeatstt.ezeats"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887002611932:android:cb5a66940693e06f5a3419",
+        "android_client_info": {
+          "package_name": "com.ezeatstt.ezeatsdrivers"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "887002611932-2ksfrg4qe29fdre2r6kh9aj4o9k0ihrg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA08z8FuKHFoNg_jKnwPDPZ0HCk_sm7xS0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "887002611932-2ksfrg4qe29fdre2r6kh9aj4o9k0ihrg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "887002611932-ovuvu2mh3jnmtt5rf5me98fc6vunegid.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ezeatstt.ezeats"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

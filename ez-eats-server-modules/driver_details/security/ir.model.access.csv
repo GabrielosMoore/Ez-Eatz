@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_driver_details_driver_details,driver.location.history.user,model_driver_location_history,,1,1,1,0
+access_driver_selection_user,driver_selection_user,model_driver_selection,,1,1,1,0
+access_driver_location_history_user,driver_location_history_user,model_driver_location_history,,1,1,1,0
